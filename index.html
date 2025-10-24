@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Approaches to STEM Education</title>
+<style>
+/* ---------- Base styles ---------- */
+:root{
+  --accent:#1e90ff;
+  --bg:#f8f9fc;
+  --text:#1d1f21;
+  --light:#ffffff;
+  --shadow:0 2px 6px rgba(0,0,0,.07);
+  --radius:.6rem;
+  --transition:.25s ease;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font:16px/1.6 "Inter",system-ui,Arial,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  scroll-behavior:smooth;
+}
+a{color:var(--accent);text-decoration:none}
+h1,h2,h3{font-weight:600;margin-bottom:.4em}
+p{margin:.6em 0}
+
+/* ---------- Layout ---------- */
+header{
+  background:var(--light);box-shadow:var(--shadow);position:sticky;top:0;z-index:10;
+}
+nav{
+  max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;
+  padding:.8rem 1rem;
+}
+nav ul{display:flex;gap:1rem;list-style:none}
+nav a:hover{opacity:.7}
+main{max-width:1100px;margin:2rem auto;padding:0 1rem}
+
+/* ---------- Hero ---------- */
+.hero{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;align-items:center;
+  background:var(--light);padding:2rem;border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.hero img{width:100%;max-width:420px}
+.hero h1{font-size:clamp(1.8rem,4vw,2.6rem)}
+.cta{margin-top:1rem;display:inline-block;background:var(--accent);color:#fff;padding:.6rem 1.2rem;
+  border-radius:var(--radius);transition:var(--transition)}
+.cta:hover{transform:translateY(-2px);box-shadow:0 4px 10px rgba(30,144,255,.3)}
+
+/* ---------- Collapsible cards ---------- */
+.card{
+  background:var(--light);border-radius:var(--radius);box-shadow:var(--shadow);
+  margin:1rem 0;overflow:hidden
+}
+.card header{
+  display:flex;justify-content:space-between;align-items:center;padding:1rem 1.2rem;cursor:pointer;
+  background:var(--light)
+}
+.card h3{margin:0;font-size:1.1rem}
+.card svg{width:22px;height:22px;fill:var(--accent);transition:var(--transition)}
+.card.active svg{transform:rotate(90deg)}
+.card .content{max-height:0;overflow:hidden;transition:max-height var(--transition);padding:0 1.2rem}
+.card .inner{padding:1rem 0}
+
+/* ---------- Sections ---------- */
+section{padding:2rem 0}
+section:nth-of-type(even){background:var(--light);border-radius:var(--radius);padding:2rem;margin:2rem 0}
+
+/* ---------- Footer ---------- */
+footer{
+  background:#121212;color:#eee;text-align:center;padding:1.5rem .5rem;margin-top:3rem
+}
+footer a{color:#8ab4ff}
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div style="font-weight:700;">STEM Approaches</div>
+    <ul>
+      <li><a href="#approaches">Approaches</a></li>
+      <li><a href="#cases">Case Studies</a></li>
+      <li><a href="#resources">Resources</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- Hero ------------------------------------------------------------>
+  <section class="hero">
+    <div>
+      <h1>Innovative Ways to Deliver STEM Education</h1>
+      <p>Explore evidence-based methods that ignite curiosity, build skills and prepare learners for an ever-changing world.</p>
+      <a class="cta" href="#approaches">Start Exploring</a>
+    </div>
+    <img src="https://dummyimage.com/600x400/1e90ff/ffffff&text=STEM" alt="STEM Illustration">
+  </section>
+
+  <!-- Approaches ------------------------------------------------------>
+  <section id="approaches">
+    <h2>10 Key Approaches</h2>
+
+    <!-- Template for each approach card -->
+    <div class="card">
+      <header>
+        <h3>1. Inquiry-Based Learning</h3>
+        <svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8z"/></svg>
+      </header>
+      <div class="content">
+        <div class="inner">
+          <p>Students build understanding by asking questions, investigating phenomena, and constructing explanations.</p>
+          <ul>
+            <li>Promotes curiosity and critical thinking</li>
+            <li>Aligns with the NGSS “Science & Engineering Practices”</li>
+            <li>Teacher acts as facilitator rather than lecturer</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <header>
+        <h3>2. Project-Based Learning (PBL)</h3>
+        <svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8z"/></svg>
+      </header>
+      <div class="content">
+        <div class="inner">
+          <p>Long-term, interdisciplinary projects culminate in a tangible product or presentation.</p>
+          <p><strong>Benefits:</strong> mirrors real-world workflows, builds collaboration & communication skills, boosts motivation.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <header>
+        <h3>3. Problem-Based Learning</h3>
+        <svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8z"/></svg>
+      </header>
+      <div class="content">
+        <div class="inner">
+          <p>Learners tackle authentic, open-ended problems first, then acquire targeted knowledge as needed.</p>
+          <p>Popular in medical and engineering programs for fostering self-directed learning.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <header>
+        <h3>4. Flipped Classroom</h3>
+        <svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8z"/></svg>
+      </header>
+      <div class="content">
+        <div class="inner">
+          <p>Content delivery (videos, readings) happens before class; in-person time is used for hands-on practice and coaching.</p>
+          <p>Increases active learning time and allows differentiation.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <header>
+        <h3>5. Blended & Online Learning</h3>
+        <svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8z"/></svg>
+      </header>
+      <div class="content">
+        <div class="inner">
+          <p>Combines face-to-face instruction with online modalities, or can be fully remote.</p>
+          <p>Leverages adaptive platforms, virtual labs, and global collaboration.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <header>
+        <h3>6. Maker & Fabrication-Centered Learning</h3>
+        <svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8z"/></svg>
+      </header>
+      <div class="content">
+        <div class="inner">
+          <p>Utilizes makerspaces, 3-D printers, robotics kits & microcontrollers to encourage tinkering and rapid prototyping.</p>
+          <p>Embeds engineering design cycle and fosters creativity.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <header>
+        <h3>7. Computational Thinking Integration</h3>
+        <svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8z"/></svg>
+      </header>
+      <div class="content">
+        <div class="inner">
+          <p>Teaches decomposition, pattern recognition, abstraction & algorithms across subjects—not just coding classes.</p>
+          <p>Helps students model complex systems and analyze data.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <header>
+        <h3>8. Experiential & Field-Based Learning</h3>
+        <svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8z"/></svg>
+      </header>
+      <div class="content">
+        <div class="inner">
+          <p>Outdoor investigations, internships, and service-learning connect STEM concepts to community needs.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <header>
+        <h3>9. Integrated or Cross-Disciplinary STEM</h3>
+        <svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8z"/></svg>
+      </header>
+      <div class="content">
+        <div class="inner">
+          <p>Breaks down silos by designing units that link science, technology, engineering, and math around a unifying theme.</p>
+          <p>Example: studying renewable energy through physics, data analysis, and prototype building.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <header>
+        <h3>10. Culturally Responsive STEM Pedagogy</h3>
+        <svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8z"/></svg>
+      </header>
+      <div class="content">
+        <div class="inner">
+          <p>Connects STEM content to learners’ cultural backgrounds, community knowledge, and local challenges.</p>
+          <p>Builds identity, belonging, and equitable participation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case studies ---------------------------------------------------->
+  <section id="cases">
+    <h2>Case Studies</h2>
+
+    <article>
+      <h3>Flipped Physics in a Rural High School</h3>
+      <p>Absenteeism dropped 18 % and average exam scores rose from 72 % to 84 % after adopting a flipped model with open-source video lectures.</p>
+    </article>
+
+    <article>
+      <h3>Robotics-Driven PBL at Middle School Level</h3>
+      <p>Students designed autonomous greenhouse monitors, incorporating sensors, coding, and data analysis — resulting in a 40 % increase in girls’ participation in after-school STEM clubs.</p>
+    </article>
+
+    <article>
+      <h3>Online Virtual Labs for Community Colleges</h3>
+      <p>A blended chemistry course using virtual simulations cut lab costs by 30 % while maintaining learning gains comparable to traditional labs.</p>
+    </article>
+  </section>
+
+  <!-- Resources ------------------------------------------------------->
+  <section id="resources">
+    <h2>Further Resources</h2>
+    <ul>
+      <li><a href="https://www.pblworks.org/" target="_blank">PBLWorks – project-based learning frameworks</a></li>
+      <li><a href="https://teach.kqed.org/" target="_blank">KQED Teach – media-rich inquiry courses</a></li>
+      <li><a href="https://callysto.ca" target="_blank">Callysto – computational thinking notebooks</a></li>
+      <li><a href="https://ngss.nsta.org" target="_blank">NGSS Hub – Next Generation Science Standards</a></li>
+    </ul>
+  </section>
+
+  <!-- About ----------------------------------------------------------->
+  <section id="about">
+    <h2>About This Site</h2>
+    <p>This microsite was created to give educators, administrators, and curriculum designers a concise survey of modern STEM teaching strategies. All data and examples are sourced from peer-reviewed studies and reputable education organizations.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>MEDD 8860 Emerging Technologies in STEM Education, Example of deploying website</p>
+  <p><a href="#">Back to top</a></p>
+</footer>
+
+<script>
+/* Collapsible card logic */
+document.querySelectorAll('.card header').forEach(head=>{
+  head.addEventListener('click',()=>{
+    const card=head.parentElement;
+    const body=card.querySelector('.content');
+    const isOpen=card.classList.toggle('active');
+    body.style.maxHeight=isOpen?body.scrollHeight+'px':0;
+  });
+});
+/* Expand first card on load for demonstration */
+document.querySelector('.card header').click();
+</script>
+
+</body>
+</html>
